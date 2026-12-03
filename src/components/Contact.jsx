@@ -3,7 +3,7 @@ import { Mail, ExternalLink, ArrowRight, MessageCircle } from 'lucide-react';
 
 const Contact = () => {
   return (
-    <section className="section-container bg-gradient-to-b from-blue-500/5 to-transparent" id="contact">
+    <section className="section-container bg-linear-to-b from-blue-500/5 to-transparent" id="contact">
       <m.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -18,8 +18,8 @@ const Contact = () => {
           transition={{ duration: 0.5 }}
           className="mb-8"
         >
-          <div className="w-20 h-20 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-blue-500 to-cyan-500 p-[1px]">
-            <div className="w-full h-full rounded-2xl bg-[#0a0a0a] flex items-center justify-center">
+          <div className="w-20 h-20 mx-auto mb-6 rounded-2xl bg-linear-to-br from-blue-500 to-cyan-500 p-px">
+            <div className="w-full h-full rounded-2xl bg-background flex items-center justify-center">
               <MessageCircle size={32} className="text-blue-400" />
             </div>
           </div>
@@ -38,10 +38,10 @@ const Contact = () => {
         >
           <a
             href="mailto:ram717155@gmail.com"
-            className="btn-primary w-full sm:w-auto justify-center"
+            className="btn-primary w-full sm:w-auto justify-center text-sm sm:text-base"
           >
             <Mail size={18} />
-            ram717155@gmail.com
+            <span className="truncate">ram717155@gmail.com</span>
             <ArrowRight size={16} />
           </a>
           
@@ -57,7 +57,7 @@ const Contact = () => {
           <p className="text-sm text-gray-500 mb-4">Or find me on</p>
           <div className="flex items-center justify-center gap-4">
             <a
-              href="https://github.com/adityadomle"
+              href="https://github.com/Ramkumar717155"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-blue-400 transition-colors"
@@ -66,7 +66,7 @@ const Contact = () => {
             </a>
             <span className="w-1 h-1 rounded-full bg-gray-600" />
             <a
-              href="https://www.linkedin.com/in/adityadomle"
+              href="https://www.linkedin.com/in/ram-kumar-689644239"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-blue-400 transition-colors"

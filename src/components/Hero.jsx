@@ -7,8 +7,8 @@ const Hero = () => {
     <section className="min-h-screen flex flex-col items-center justify-center px-4 py-16 relative overflow-hidden">
       <div className="absolute inset-0 bg-linear-to-b from-blue-500/5 via-transparent to-transparent" />
       
-      <div className="absolute top-20 left-10 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl animate-pulse-glow" />
-      <div className="absolute bottom-20 right-10 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl animate-pulse-glow" style={{ animationDelay: '1s' }} />
+      <div className="absolute top-20 left-10 w-48 sm:w-72 h-48 sm:h-72 bg-blue-500/10 rounded-full blur-3xl animate-pulse-glow" />
+      <div className="absolute bottom-20 right-10 w-64 sm:w-96 h-64 sm:h-96 bg-cyan-500/10 rounded-full blur-3xl animate-pulse-glow" style={{ animationDelay: '1s' }} />
       
       <m.div
         initial={{ opacity: 0, y: 30 }}
@@ -84,7 +84,7 @@ const Hero = () => {
             <Github size={20} className="text-blue-400" />
           </a>
           <a
-            href="#"
+            href="https://www.linkedin.com/in/ram-kumar-689644239"
             target="_blank"
             rel="noopener noreferrer"
             className="icon-container hover:border-blue-400/50 transition-all duration-300"
@@ -117,8 +117,7 @@ const Hero = () => {
           transition={{ delay: 0.9 }}
           className="text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10"
         >
-          Self-taught Full-Stack Developer from India, specializing in modern web technologies and open-source development. Passionate about building scalable applications with Next.js and contributing to the developer community through open-source projects.
-        </m.p>
+Self-taught Full Stack Developer skilled in building scalable web apps, CRM/ERP systems, and real-time solutions with strong focus on performance and reliability.        </m.p>
         
         <m.div
           initial={{ opacity: 0, y: 20 }}
@@ -134,14 +133,14 @@ const Hero = () => {
           <a href="#projects" className="btn-secondary">
             View Projects
           </a>
-          {/* <a 
-            href="/resume.pdf" 
-            download="Aditya_Domle_Resume.pdf"
+          <a 
+            href="images/resume/Ram_general_resume.pdf" 
+            download="Ramkumar_resume.pdf"
             className="btn-secondary"
           >
             <FileText size={18} />
             Resume
-          </a> */}
+          </a>
         </m.div>
         
         <m.div

@@ -87,17 +87,17 @@ const Journey = () => {
               
               <div className="md:w-1/2 pl-10 md:pl-0">
                 <div className="glass-card group">
-                  <div className="flex items-start justify-between mb-4">
-                    <div className="flex items-center gap-3">
-                      <div className="icon-container w-10! h-10! p-2!">
+                  <div className="flex flex-wrap items-start justify-between gap-2 mb-4">
+                    <div className="flex items-center gap-3 min-w-0">
+                      <div className="icon-container w-10! h-10! p-2! shrink-0">
                         <exp.icon size={20} className="text-blue-400" />
                       </div>
-                      <div>
-                        <h3 className="text-lg text-white font-semibold">{exp.title}</h3>
+                      <div className="min-w-0">
+                        <h3 className="text-lg text-white font-semibold truncate">{exp.title}</h3>
                         <p className="text-blue-400 text-sm font-medium">{exp.role}</p>
                       </div>
                     </div>
-                    <span className="text-xs text-gray-500 bg-blue-500/10 px-3 py-1 rounded-full border border-blue-500/20">
+                    <span className="text-xs text-gray-500 bg-blue-500/10 px-3 py-1 rounded-full border border-blue-500/20 shrink-0">
                       {exp.period}
                     </span>
                   </div>
